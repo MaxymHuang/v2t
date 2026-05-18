@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/zsh
 set -euo pipefail
 
 HF_MODEL_ID="${HF_MODEL_ID:-unsloth/Qwen2.5-3B-Instruct-unsloth-bnb-4bit}"
@@ -19,8 +19,8 @@ fi
 # Optional: download a ready-made GGUF instead of converting safetensors
 if [[ -n "${HF_GGUF_REPO:-}" && -n "${HF_GGUF_FILE:-}" ]]; then
   echo "Downloading GGUF ${HF_GGUF_REPO}/${HF_GGUF_FILE} ..."
-  pip install -q --no-cache-dir "huggingface_hub[cli]"
-  huggingface-cli download "$HF_GGUF_REPO" "$HF_GGUF_FILE" \
+  pip install -q --no-cache-dir --break-system-packages "huggingface_hub[cli]"
+  hf download "$HF_GGUF_REPO" "$HF_GGUF_FILE" \
     --local-dir /models/gguf_download \
     ${HF_TOKEN:+--token "$HF_TOKEN"}
   cp "/models/gguf_download/${HF_GGUF_FILE}" "$GGUF_PATH"
@@ -29,8 +29,8 @@ if [[ -n "${HF_GGUF_REPO:-}" && -n "${HF_GGUF_FILE:-}" ]]; then
 fi
 
 echo "Downloading ${HF_MODEL_ID} (this may take a while) ..."
-pip install -q --no-cache-dir "huggingface_hub[cli]"
-huggingface-cli download "$HF_MODEL_ID" \
+pip install -q --no-cache-dir --break-system-packages "huggingface_hub[cli]"
+hf download "$HF_MODEL_ID" \
   --local-dir "$HF_DIR" \
   ${HF_TOKEN:+--token "$HF_TOKEN"}
 
@@ -41,7 +41,7 @@ if [[ ! -f "$CONVERT_SCRIPT" ]]; then
 fi
 
 echo "Converting to GGUF: $GGUF_PATH"
-python "$CONVERT_SCRIPT" "$HF_DIR" --outfile "$GGUF_PATH" --outtype f16
+python3 "$CONVERT_SCRIPT" "$HF_DIR" --outfile "$GGUF_PATH" --outtype f16
 
 if [[ ! -f "$GGUF_PATH" ]]; then
   echo "ERROR: conversion did not produce $GGUF_PATH"

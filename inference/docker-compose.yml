@@ -9,7 +9,7 @@ services:
       NVIDIA_DRIVER_CAPABILITIES: compute,utility
     volumes:
       - ./scripts:/scripts:ro
-      - model-data:/models
+      - ${HOME}/models:/models
     gpus: all
     deploy:
       resources:
@@ -29,7 +29,7 @@ services:
       NVIDIA_VISIBLE_DEVICES: all
       NVIDIA_DRIVER_CAPABILITIES: compute,utility
     volumes:
-      - model-data:/models:ro
+      - ${HOME}/models:/models:ro
     depends_on:
       model-init:
         condition: service_completed_successfully
@@ -43,5 +43,3 @@ services:
               capabilities: [gpu]
     restart: unless-stopped
 
-volumes:
-  model-data:
