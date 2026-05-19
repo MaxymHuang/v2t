@@ -1,0 +1,22 @@
+[project]
+name = "v2chat-mcp-web-tools"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "ddgs>=9.14.4",
+    "httpx>=0.28.1",
+    "mcp>=1.27.1",
+    "pydantic>=2.13.4",
+]
+
+[project.scripts]
+mcp-web-tools = "mcp_server.web_tools.server:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
