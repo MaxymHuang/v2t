@@ -1,0 +1,57 @@
+{
+  "custom_whisper_inference.py": {
+    "mtime": 1784880715.1089737,
+    "ast_hash": "ebca66ce30946250a5d92c7839427739",
+    "semantic_hash": "ebca66ce30946250a5d92c7839427739"
+  },
+  "esp32.cpp": {
+    "mtime": 1784880715.1091712,
+    "ast_hash": "e75471e8e5a74adc4218f0d8d2dd81ee",
+    "semantic_hash": "e75471e8e5a74adc4218f0d8d2dd81ee"
+  },
+  "inference/scripts/init_model.sh": {
+    "mtime": 1784880715.1100662,
+    "ast_hash": "11bbf354c4afe0ba8c1e140ac9de9b80",
+    "semantic_hash": "11bbf354c4afe0ba8c1e140ac9de9b80"
+  },
+  "inference/scripts/start_server.sh": {
+    "mtime": 1784880715.110196,
+    "ast_hash": "77ede30701beb7afd5adc5b2842b9500",
+    "semantic_hash": "77ede30701beb7afd5adc5b2842b9500"
+  },
+  "llm_client.py": {
+    "mtime": 1784880715.1103241,
+    "ast_hash": "993ffd3a122c4d7056aa0dc6a5892140",
+    "semantic_hash": "993ffd3a122c4d7056aa0dc6a5892140"
+  },
+  "server.py": {
+    "mtime": 1784880715.110664,
+    "ast_hash": "f1b6eb0fecb37d13577bf77d49a831ce",
+    "semantic_hash": "f1b6eb0fecb37d13577bf77d49a831ce"
+  },
+  "README.md": {
+    "mtime": 1784880715.1082416,
+    "ast_hash": "e4355b0c683e0c992931f9daf1e33ba2",
+    "semantic_hash": "e4355b0c683e0c992931f9daf1e33ba2"
+  },
+  "WEBSOCKET_SETUP.md": {
+    "mtime": 1784880715.1084538,
+    "ast_hash": "ca92b047ac21d93c3ea5125fb7161aa3",
+    "semantic_hash": "ca92b047ac21d93c3ea5125fb7161aa3"
+  },
+  "blog.md": {
+    "mtime": 1784880715.1087332,
+    "ast_hash": "cd9c35bbbe671e3f368225fe6fb2369d",
+    "semantic_hash": "cd9c35bbbe671e3f368225fe6fb2369d"
+  },
+  "inference/docker-compose.yml": {
+    "mtime": 1784880715.1097112,
+    "ast_hash": "77e32cdbf0d50c7ce98e729890885a1f",
+    "semantic_hash": "77e32cdbf0d50c7ce98e729890885a1f"
+  },
+  "requirements.txt": {
+    "mtime": 1784880715.1104379,
+    "ast_hash": "5fe64da757b9df401a67e8b1b26aa055",
+    "semantic_hash": "5fe64da757b9df401a67e8b1b26aa055"
+  }
+}
